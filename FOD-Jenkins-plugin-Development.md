@@ -39,6 +39,10 @@ The source code is located here:
 
 7. Always restart Jenkins website after any changes -> uninstalling a plugin, reinstalling a plugin
 
+8. DO NOT REMOVE unused methods in plugin classes. Many of them are called by convention by the plugin framework.
+
+   For example, any parameter of a plugin needs a getter and setter named with a get/set prefix added to the camel-cased property name
+
 ## Deployment
 
 Jenkins plugins are deployed to an artifact repository here:
