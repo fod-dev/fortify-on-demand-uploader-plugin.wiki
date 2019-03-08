@@ -1,1 +1,1 @@
-Welcome to the fortify-on-demand-uploader-plugin wiki!
+[FOD Jenkins Plugin Development](https://github.com/fod-dev/fortify-on-demand-uploader-plugin/wiki/FOD-Jenkins-plugin-Development)
