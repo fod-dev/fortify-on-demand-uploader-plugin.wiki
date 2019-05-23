@@ -1,3 +1,7 @@
+## Prerequirements
+
+1. jdk 8 -> https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
 ## Development Process
 
 1. Install jenkins locally -> https://jenkins.io/download/
